@@ -1,0 +1,1 @@
+("8.6" ta6nt ("20b1bd1eb3094dea01668db6afc7fedf4c2f805f" . "a0f0828ba9c6c28fee9057792ea4305a1b35bb70") (collects #"a-d" #"disk" #"disk.rkt") (collects #"a-d" #"scheme-tools.rkt") (collects #"r7rs" #"base.rkt") (collects #"r7rs" #"lang" #"reader.rkt") (collects #"r7rs" #"main.rkt") (collects #"racket" #"base.rkt") (collects #"racket" #"runtime-config.rkt"))
